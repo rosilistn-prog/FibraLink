@@ -1,0 +1,139 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #FFF7F8;
+    color: #4A241C;
+}
+
+header {
+    background-color: #F8D7E3;
+    text-align: center;
+    padding: 30px 15px;
+    border-bottom: 5px solid #E83E75;
+}
+
+header h1 {
+    color: #E83E75;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+header img {
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+}
+
+header h2 {
+    color: #4A241C;
+}
+
+nav {
+    background-color: #4A241C;
+    text-align: center;
+    padding: 18px 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 8px;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #F8A9C4;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 25px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    border: 2px solid #F8D7E3;
+}
+
+h2 {
+    color: #E83E75;
+    text-align: center;
+}
+
+h3 {
+    color: #6B382B;
+}
+
+section img {
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border-radius: 12px;
+    border: 3px solid #F8D7E3;
+}
+
+p {
+    line-height: 1.6;
+}
+
+ul {
+    line-height: 2;
+}
+
+section a {
+    display: inline-block;
+    background-color: #E83E75;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+section a:hover {
+    background-color: #4A241C;
+}
+
+footer {
+    background-color: #4A241C;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-top: 5px solid #E83E75;
+}
+
+@media screen and (max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: block;
+        margin: 12px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    section img {
+        width: 100%;
+        max-width: 300px;
+    }
+}
